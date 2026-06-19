@@ -1,0 +1,10 @@
+{
+  "destination" : "com.custom.logger",
+  "path" : "/com/custom/logger",
+  "interface" : "com.custom.logger",
+  "member" : "vSendMessage",
+  "signature" : "isb",
+
+  "fuzz_fields" : [1]
+
+}

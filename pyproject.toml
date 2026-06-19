@@ -14,7 +14,8 @@ classifiers = [
 ]
 license = {text = "MIT"}
 dependencies = [
-  "typer"
+  "typer",
+    "dbus-next",
 ]
 requires-python = ">= 3.10"
 
@@ -24,7 +25,7 @@ test = [
     "pytest",  # testing
     "ruff",  # linting
     "ty", # checking types
-    "ipdb"    
+    "ipdb"
 ]
 
 [project.urls]
